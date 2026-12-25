@@ -7,7 +7,5 @@
 4. <b>快速翻开</b>：在已翻开的数字上轻点一下——若周围插旗数正好等于数字，其余格子会自动翻开。\n\n
 5. <b>计时与记录</b>：从第一次点击开始计时，获胜后会自动保存该难度的最佳成绩。</string>
     <string name="about_text"><b>扫雷 · Android 版 v1.0</b>\n\n
-复刻 Windows 7 自带小游戏《扫雷》的经典界面与手感。\n\n
-纯 Java + 原生 Android View 实现，零依赖、无需联网。\n
-逻辑翻译自网页版 game.js，可对照阅读。</string>
+复刻 Windows 7 自带小游戏《扫雷》的经典界面与手感。\n\n</string>
 </resources>
