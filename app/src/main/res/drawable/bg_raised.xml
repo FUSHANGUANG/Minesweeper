@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+
+<!-- =====================================================================
+     bg_raised.xml —— “凸起”立体边框（对应网页版 .window）
+     和 bg_sunken 正好相反：上/左亮白，下/右暗灰。
+     ===================================================================== -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 第 1 层：整块白色（形成上、左的亮边） -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" />
+        </shape>
+    </item>
+    <!-- 第 2 层：向右下错开 2dp 的暗灰（形成下、右的暗边） -->
+    <item android:left="2dp" android:top="2dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#808080" />
+        </shape>
+    </item>
+    <!-- 第 3 层：中间盖回经典灰 -->
+    <item android:left="2dp" android:top="2dp" android:right="2dp" android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#C0C0C0" />
+        </shape>
+    </item>
+</layer-list>

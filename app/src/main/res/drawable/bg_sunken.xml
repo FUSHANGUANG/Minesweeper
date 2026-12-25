@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+
+
+<!-- =====================================================================
+     bg_sunken.xml —— “凹陷”立体边框（对应网页版 .panel / .board-frame）
+     经典扫雷的立体感技巧：光从左上来——上/左暗灰，下/右亮白。
+     三层叠加：暗灰打底 → 白色偏移 → 中间盖回灰色，只露出 2dp 的边缘。
+     ===================================================================== -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 第 1 层：整块暗灰（形成上、左的暗边） -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#808080" />
+        </shape>
+    </item>
+    <!-- 第 2 层：向右下错开 2dp 的白色（形成下、右的亮边） -->
+    <item android:left="2dp" android:top="2dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" />
+        </shape>
+    </item>
+    <!-- 第 3 层：中间盖回经典灰，只露出四周的边 -->
+    <item android:left="2dp" android:top="2dp" android:right="2dp" android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#C0C0C0" />
+        </shape>
+    </item>
+</layer-list>

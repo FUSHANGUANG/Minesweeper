@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">扫雷</string>
+    <string name="rules_text"><b>目标：</b>翻开所有<b>不是雷</b>的格子，千万别踩雷！\n\n
+1. <b>轻点</b>：翻开格子。第一次点击永远不会踩雷。\n\n
+2. <b>长按</b>：插旗 🚩 标记你认为是雷的格子；再长按一次变问号 ?，再长按一次取消。\n\n
+3. <b>数字的含义</b>：以这个格子为中心，周围 8 个格子里一共有几颗雷。\n\n
+4. <b>快速翻开</b>：在已翻开的数字上轻点一下——若周围插旗数正好等于数字，其余格子会自动翻开。\n\n
+5. <b>计时与记录</b>：从第一次点击开始计时，获胜后会自动保存该难度的最佳成绩。</string>
+    <string name="about_text"><b>扫雷 · Android 版 v1.0</b>\n\n
+复刻 Windows 7 自带小游戏《扫雷》的经典界面与手感。\n\n
+纯 Java + 原生 Android View 实现，零依赖、无需联网。\n
+逻辑翻译自网页版 game.js，可对照阅读。</string>
+</resources>

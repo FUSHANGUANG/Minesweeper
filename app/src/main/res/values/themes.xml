@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.EmptyViewsActivity" parent="Theme.Material3.DayNight">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="actionBarTheme">@style/ThemeOverlay.App.ActionBar</item>
+    </style>
+
+    <style name="Theme.EmptyViewsActivity" parent="Base.Theme.EmptyViewsActivity" />
+
+    <style name="ThemeOverlay.App.ActionBar" parent="ThemeOverlay.AppCompat.ActionBar">
+        <item name="colorControlNormal">#FFFFFFFF</item>
+        <item name="actionMenuTextColor">#FFFFFFFF</item>
+    </style>
+
+
+
+</resources>

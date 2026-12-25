@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+
+
+<!-- 笑脸按钮的边框：平时凸起，按下时凹陷（selector = 状态选择器） -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true" android:drawable="@drawable/bg_sunken" />
+    <item android:drawable="@drawable/bg_raised" />
+</selector>
