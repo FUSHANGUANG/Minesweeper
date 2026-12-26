@@ -99,7 +99,7 @@ public class MainActivity extends AppCompatActivity implements MinesweeperGame.C
         if (diff < 0 || diff >= MinesweeperGame.DIFFS.length) diff = 0;
         marksOn = prefs.getBoolean(KEY_MARKS, true);
         boardView.setMarksOn(marksOn);
-        newGame(diff);
+        newGame(diff);//开始游戏
 
         handler.post(tick);//秒表开始计时
     }
